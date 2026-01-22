@@ -1,0 +1,6 @@
+in/*
+!in/example.mmd
+out/*
+!out/example.svg
+node_modules
+.DS_Store
